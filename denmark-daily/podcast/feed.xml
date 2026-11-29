@@ -10,6 +10,16 @@
   <itunes:category text="History"/>
   <itunes:explicit>false</itunes:explicit>
   <item>
+    <title>Bread, Butter and a Hundred Toppings — The Art of Smørrebrød</title>
+    <description>Food. Read the full entry with sources at https://dalran-lab.github.io/dalran-pages/denmark-daily/entry/2026-11-29-bread-butter-and-a-hundred-toppings.html</description>
+    <link>https://dalran-lab.github.io/dalran-pages/denmark-daily/</link>
+    <guid isPermaLink="false">denmark-daily-2026-11-29-bread-butter-and-a-hundred-toppings</guid>
+    <pubDate>Sun, 29 Nov 2026 06:00:00 +0100</pubDate>
+    <enclosure url="https://dalran-lab.github.io/dalran-pages/denmark-daily/podcast/audio/2026-11-29-bread-butter-and-a-hundred-toppings.m4a" length="624698" type="audio/x-m4a"/>
+    <itunes:duration>2:29</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>The Vienna Bread That Became Danish — The Strange Origins of Wienerbrød</title>
     <description>Food. Read the full entry with sources at https://dalran-lab.github.io/dalran-pages/denmark-daily/entry/2026-11-28-the-vienna-bread-that-became-danish.html</description>
     <link>https://dalran-lab.github.io/dalran-pages/denmark-daily/</link>
@@ -137,16 +147,6 @@
     <pubDate>Mon, 16 Nov 2026 06:00:00 +0100</pubDate>
     <enclosure url="https://dalran-lab.github.io/dalran-pages/denmark-daily/podcast/audio/2026-11-16-nine-months-in-power.m4a" length="728345" type="audio/x-m4a"/>
     <itunes:duration>2:53</itunes:duration>
-    <itunes:explicit>false</itunes:explicit>
-  </item>
-  <item>
-    <title>Dive Right In — How Copenhagen's Harbour Became a Swimming Pool</title>
-    <description>Society. Read the full entry with sources at https://dalran-lab.github.io/dalran-pages/denmark-daily/entry/2026-11-15-dive-right-in.html</description>
-    <link>https://dalran-lab.github.io/dalran-pages/denmark-daily/</link>
-    <guid isPermaLink="false">denmark-daily-2026-11-15-dive-right-in</guid>
-    <pubDate>Sun, 15 Nov 2026 06:00:00 +0100</pubDate>
-    <enclosure url="https://dalran-lab.github.io/dalran-pages/denmark-daily/podcast/audio/2026-11-15-dive-right-in.m4a" length="591949" type="audio/x-m4a"/>
-    <itunes:duration>2:21</itunes:duration>
     <itunes:explicit>false</itunes:explicit>
   </item>
 </channel>

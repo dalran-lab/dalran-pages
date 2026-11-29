@@ -119,3 +119,4 @@ Format: `date · category · slug · short topic description`.
 - 2026-11-26 · Society · behind-the-gate · Behind the Gate — Christiania and Copenhagen's Freetown Experiment
 - 2026-11-27 · Science · the-astronomer-who-built-his-own-island · The Astronomer Who Built His Own Island — Tycho Brahe and Uraniborg
 - 2026-11-28 · Food · the-vienna-bread-that-became-danish · The Vienna Bread That Became Danish — The Strange Origins of Wienerbrød
+- 2026-11-29 · Food · bread-butter-and-a-hundred-toppings · Bread, Butter and a Hundred Toppings — The Art of Smørrebrød
