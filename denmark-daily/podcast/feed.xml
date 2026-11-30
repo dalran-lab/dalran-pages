@@ -10,6 +10,16 @@
   <itunes:category text="History"/>
   <itunes:explicit>false</itunes:explicit>
   <item>
+    <title>The Chair Simply Called The Chair — Hans Wegner's Danish Design</title>
+    <description>Art &amp; Design. Read the full entry with sources at https://dalran-lab.github.io/dalran-pages/denmark-daily/entry/2026-11-30-the-chair-simply-called-the-chair.html</description>
+    <link>https://dalran-lab.github.io/dalran-pages/denmark-daily/</link>
+    <guid isPermaLink="false">denmark-daily-2026-11-30-the-chair-simply-called-the-chair</guid>
+    <pubDate>Mon, 30 Nov 2026 06:00:00 +0100</pubDate>
+    <enclosure url="https://dalran-lab.github.io/dalran-pages/denmark-daily/podcast/audio/2026-11-30-the-chair-simply-called-the-chair.m4a" length="609970" type="audio/x-m4a"/>
+    <itunes:duration>2:25</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>Bread, Butter and a Hundred Toppings — The Art of Smørrebrød</title>
     <description>Food. Read the full entry with sources at https://dalran-lab.github.io/dalran-pages/denmark-daily/entry/2026-11-29-bread-butter-and-a-hundred-toppings.html</description>
     <link>https://dalran-lab.github.io/dalran-pages/denmark-daily/</link>
@@ -137,16 +147,6 @@
     <pubDate>Tue, 17 Nov 2026 06:00:00 +0100</pubDate>
     <enclosure url="https://dalran-lab.github.io/dalran-pages/denmark-daily/podcast/audio/2026-11-17-interiors-of-silence.m4a" length="641073" type="audio/x-m4a"/>
     <itunes:duration>2:33</itunes:duration>
-    <itunes:explicit>false</itunes:explicit>
-  </item>
-  <item>
-    <title>Nine Months in Power — Struensee, the Mad King and the Queen's Scaffold</title>
-    <description>Monarchy. Read the full entry with sources at https://dalran-lab.github.io/dalran-pages/denmark-daily/entry/2026-11-16-nine-months-in-power.html</description>
-    <link>https://dalran-lab.github.io/dalran-pages/denmark-daily/</link>
-    <guid isPermaLink="false">denmark-daily-2026-11-16-nine-months-in-power</guid>
-    <pubDate>Mon, 16 Nov 2026 06:00:00 +0100</pubDate>
-    <enclosure url="https://dalran-lab.github.io/dalran-pages/denmark-daily/podcast/audio/2026-11-16-nine-months-in-power.m4a" length="728345" type="audio/x-m4a"/>
-    <itunes:duration>2:53</itunes:duration>
     <itunes:explicit>false</itunes:explicit>
   </item>
 </channel>
