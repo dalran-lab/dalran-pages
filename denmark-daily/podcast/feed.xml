@@ -10,6 +10,16 @@
   <itunes:category text="History"/>
   <itunes:explicit>false</itunes:explicit>
   <item>
+    <title>The Silence in the Room — Vilhelm Hammershøi's Grey Interiors</title>
+    <description>Art &amp; Design. Read the full entry with sources at https://dalran-lab.github.io/dalran-pages/denmark-daily/entry/2026-12-02-the-silence-in-the-room.html</description>
+    <link>https://dalran-lab.github.io/dalran-pages/denmark-daily/</link>
+    <guid isPermaLink="false">denmark-daily-2026-12-02-the-silence-in-the-room</guid>
+    <pubDate>Wed, 02 Dec 2026 06:00:00 +0100</pubDate>
+    <enclosure url="https://dalran-lab.github.io/dalran-pages/denmark-daily/podcast/audio/2026-12-02-the-silence-in-the-room.m4a" length="617851" type="audio/x-m4a"/>
+    <itunes:duration>2:27</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>Stones That Named a Nation — The Jelling Runestones</title>
     <description>Vikings. Read the full entry with sources at https://dalran-lab.github.io/dalran-pages/denmark-daily/entry/2026-12-01-stones-that-named-a-nation.html</description>
     <link>https://dalran-lab.github.io/dalran-pages/denmark-daily/</link>
@@ -137,16 +147,6 @@
     <pubDate>Thu, 19 Nov 2026 06:00:00 +0100</pubDate>
     <enclosure url="https://dalran-lab.github.io/dalran-pages/denmark-daily/podcast/audio/2026-11-19-the-nobleman-who-measured-the-sky.m4a" length="639752" type="audio/x-m4a"/>
     <itunes:duration>2:33</itunes:duration>
-    <itunes:explicit>false</itunes:explicit>
-  </item>
-  <item>
-    <title>The Eclipse That Was Late — Ole Rømer and the Speed of Light</title>
-    <description>Science. Read the full entry with sources at https://dalran-lab.github.io/dalran-pages/denmark-daily/entry/2026-11-18-the-eclipse-that-was-late.html</description>
-    <link>https://dalran-lab.github.io/dalran-pages/denmark-daily/</link>
-    <guid isPermaLink="false">denmark-daily-2026-11-18-the-eclipse-that-was-late</guid>
-    <pubDate>Wed, 18 Nov 2026 06:00:00 +0100</pubDate>
-    <enclosure url="https://dalran-lab.github.io/dalran-pages/denmark-daily/podcast/audio/2026-11-18-the-eclipse-that-was-late.m4a" length="592635" type="audio/x-m4a"/>
-    <itunes:duration>2:21</itunes:duration>
     <itunes:explicit>false</itunes:explicit>
   </item>
 </channel>
