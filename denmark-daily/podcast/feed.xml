@@ -10,6 +10,16 @@
   <itunes:category text="History"/>
   <itunes:explicit>false</itunes:explicit>
   <item>
+    <title>The Astronomer Who Caught Light Running Late — Ole Rømer's 1676 Discovery</title>
+    <description>Science. Read the full entry with sources at https://dalran-lab.github.io/dalran-pages/denmark-daily/entry/2026-12-03-the-astronomer-who-caught-light-running-late.html</description>
+    <link>https://dalran-lab.github.io/dalran-pages/denmark-daily/</link>
+    <guid isPermaLink="false">denmark-daily-2026-12-03-the-astronomer-who-caught-light-running-late</guid>
+    <pubDate>Thu, 03 Dec 2026 06:00:00 +0100</pubDate>
+    <enclosure url="https://dalran-lab.github.io/dalran-pages/denmark-daily/podcast/audio/2026-12-03-the-astronomer-who-caught-light-running-late.m4a" length="639242" type="audio/x-m4a"/>
+    <itunes:duration>2:32</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>The Silence in the Room — Vilhelm Hammershøi's Grey Interiors</title>
     <description>Art &amp; Design. Read the full entry with sources at https://dalran-lab.github.io/dalran-pages/denmark-daily/entry/2026-12-02-the-silence-in-the-room.html</description>
     <link>https://dalran-lab.github.io/dalran-pages/denmark-daily/</link>
@@ -137,16 +147,6 @@
     <pubDate>Fri, 20 Nov 2026 06:00:00 +0100</pubDate>
     <enclosure url="https://dalran-lab.github.io/dalran-pages/denmark-daily/podcast/audio/2026-11-20-what-is-lost-outward-shall-be-won-inward.m4a" length="634839" type="audio/x-m4a"/>
     <itunes:duration>2:31</itunes:duration>
-    <itunes:explicit>false</itunes:explicit>
-  </item>
-  <item>
-    <title>The Nobleman Who Measured the Sky — Tycho Brahe's Uraniborg</title>
-    <description>Science. Read the full entry with sources at https://dalran-lab.github.io/dalran-pages/denmark-daily/entry/2026-11-19-the-nobleman-who-measured-the-sky.html</description>
-    <link>https://dalran-lab.github.io/dalran-pages/denmark-daily/</link>
-    <guid isPermaLink="false">denmark-daily-2026-11-19-the-nobleman-who-measured-the-sky</guid>
-    <pubDate>Thu, 19 Nov 2026 06:00:00 +0100</pubDate>
-    <enclosure url="https://dalran-lab.github.io/dalran-pages/denmark-daily/podcast/audio/2026-11-19-the-nobleman-who-measured-the-sky.m4a" length="639752" type="audio/x-m4a"/>
-    <itunes:duration>2:33</itunes:duration>
     <itunes:explicit>false</itunes:explicit>
   </item>
 </channel>

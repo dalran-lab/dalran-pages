@@ -123,3 +123,4 @@ Format: `date · category · slug · short topic description`.
 - 2026-11-30 · Art & Design · the-chair-simply-called-the-chair · The Chair Simply Called The Chair — Hans Wegner's Danish Design
 - 2026-12-01 · Vikings · stones-that-named-a-nation · Stones That Named a Nation — The Jelling Runestones
 - 2026-12-02 · Art & Design · the-silence-in-the-room · The Silence in the Room — Vilhelm Hammershøi's Grey Interiors
+- 2026-12-03 · Science · the-astronomer-who-caught-light-running-late · The Astronomer Who Caught Light Running Late — Ole Rømer's 1676 Discovery
