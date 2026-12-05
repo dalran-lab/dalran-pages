@@ -10,6 +10,16 @@
   <itunes:category text="History"/>
   <itunes:explicit>false</itunes:explicit>
   <item>
+    <title>Four Hundred Years Without Losing a Second — Jens Olsen's World Clock</title>
+    <description>Science. Read the full entry with sources at https://dalran-lab.github.io/dalran-pages/denmark-daily/entry/2026-12-05-four-hundred-years-without-losing-a-second.html</description>
+    <link>https://dalran-lab.github.io/dalran-pages/denmark-daily/</link>
+    <guid isPermaLink="false">denmark-daily-2026-12-05-four-hundred-years-without-losing-a-second</guid>
+    <pubDate>Sat, 05 Dec 2026 06:00:00 +0100</pubDate>
+    <enclosure url="https://dalran-lab.github.io/dalran-pages/denmark-daily/podcast/audio/2026-12-05-four-hundred-years-without-losing-a-second.m4a" length="630588" type="audio/x-m4a"/>
+    <itunes:duration>2:30</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>Foraged From the Forest Floor — Noma and the New Nordic Revolution</title>
     <description>Food. Read the full entry with sources at https://dalran-lab.github.io/dalran-pages/denmark-daily/entry/2026-12-04-foraged-from-the-forest-floor.html</description>
     <link>https://dalran-lab.github.io/dalran-pages/denmark-daily/</link>
@@ -137,16 +147,6 @@
     <pubDate>Sun, 22 Nov 2026 06:00:00 +0100</pubDate>
     <enclosure url="https://dalran-lab.github.io/dalran-pages/denmark-daily/podcast/audio/2026-11-22-brick-copper-and-ambition.m4a" length="635284" type="audio/x-m4a"/>
     <itunes:duration>2:31</itunes:duration>
-    <itunes:explicit>false</itunes:explicit>
-  </item>
-  <item>
-    <title>Layers of Time — Nicolas Steno and the Birth of Geology</title>
-    <description>Science. Read the full entry with sources at https://dalran-lab.github.io/dalran-pages/denmark-daily/entry/2026-11-21-layers-of-time.html</description>
-    <link>https://dalran-lab.github.io/dalran-pages/denmark-daily/</link>
-    <guid isPermaLink="false">denmark-daily-2026-11-21-layers-of-time</guid>
-    <pubDate>Sat, 21 Nov 2026 06:00:00 +0100</pubDate>
-    <enclosure url="https://dalran-lab.github.io/dalran-pages/denmark-daily/podcast/audio/2026-11-21-layers-of-time.m4a" length="683780" type="audio/x-m4a"/>
-    <itunes:duration>2:42</itunes:duration>
     <itunes:explicit>false</itunes:explicit>
   </item>
 </channel>
