@@ -126,3 +126,4 @@ Format: `date · category · slug · short topic description`.
 - 2026-12-03 · Science · the-astronomer-who-caught-light-running-late · The Astronomer Who Caught Light Running Late — Ole Rømer's 1676 Discovery
 - 2026-12-04 · Food · foraged-from-the-forest-floor · Foraged From the Forest Floor — Noma and the New Nordic Revolution
 - 2026-12-05 · Science · four-hundred-years-without-losing-a-second · Four Hundred Years Without Losing a Second — Jens Olsen's World Clock
+- 2026-12-06 · Art & Design · painting-the-edge-of-denmark · Painting the Edge of Denmark — The Skagen Painters and the Light at World's End
