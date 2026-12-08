@@ -128,3 +128,4 @@ Format: `date · category · slug · short topic description`.
 - 2026-12-05 · Science · four-hundred-years-without-losing-a-second · Four Hundred Years Without Losing a Second — Jens Olsen's World Clock
 - 2026-12-06 · Art & Design · painting-the-edge-of-denmark · Painting the Edge of Denmark — The Skagen Painters and the Light at World's End
 - 2026-12-07 · Politics · five-weeks-in-june · Five Weeks in June — How Denmark Traded a Crown for a Constitution
+- 2026-12-08 · Art & Design · the-ant-that-conquered-the-world · The Ant That Conquered the World — Arne Jacobsen's Danish Design

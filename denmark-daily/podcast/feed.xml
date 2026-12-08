@@ -10,6 +10,16 @@
   <itunes:category text="History"/>
   <itunes:explicit>false</itunes:explicit>
   <item>
+    <title>The Ant That Conquered the World — Arne Jacobsen's Danish Design</title>
+    <description>Art &amp; Design. Read the full entry with sources at https://dalran-lab.github.io/dalran-pages/denmark-daily/entry/2026-12-08-the-ant-that-conquered-the-world.html</description>
+    <link>https://dalran-lab.github.io/dalran-pages/denmark-daily/</link>
+    <guid isPermaLink="false">denmark-daily-2026-12-08-the-ant-that-conquered-the-world</guid>
+    <pubDate>Tue, 08 Dec 2026 06:00:00 +0100</pubDate>
+    <enclosure url="https://dalran-lab.github.io/dalran-pages/denmark-daily/podcast/audio/2026-12-08-the-ant-that-conquered-the-world.m4a" length="636649" type="audio/x-m4a"/>
+    <itunes:duration>2:32</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>Five Weeks in June — How Denmark Traded a Crown for a Constitution</title>
     <description>Politics. Read the full entry with sources at https://dalran-lab.github.io/dalran-pages/denmark-daily/entry/2026-12-07-five-weeks-in-june.html</description>
     <link>https://dalran-lab.github.io/dalran-pages/denmark-daily/</link>
@@ -137,16 +147,6 @@
     <pubDate>Wed, 25 Nov 2026 06:00:00 +0100</pubDate>
     <enclosure url="https://dalran-lab.github.io/dalran-pages/denmark-daily/podcast/audio/2026-11-25-lucky-per-and-denmark-s-uneasy-bargain-with-prog.m4a" length="689060" type="audio/x-m4a"/>
     <itunes:duration>2:43</itunes:duration>
-    <itunes:explicit>false</itunes:explicit>
-  </item>
-  <item>
-    <title>The Bishop Who Built a City — Absalon and the Founding of Copenhagen</title>
-    <description>History. Read the full entry with sources at https://dalran-lab.github.io/dalran-pages/denmark-daily/entry/2026-11-24-the-bishop-who-built-a-city.html</description>
-    <link>https://dalran-lab.github.io/dalran-pages/denmark-daily/</link>
-    <guid isPermaLink="false">denmark-daily-2026-11-24-the-bishop-who-built-a-city</guid>
-    <pubDate>Tue, 24 Nov 2026 06:00:00 +0100</pubDate>
-    <enclosure url="https://dalran-lab.github.io/dalran-pages/denmark-daily/podcast/audio/2026-11-24-the-bishop-who-built-a-city.m4a" length="627266" type="audio/x-m4a"/>
-    <itunes:duration>2:29</itunes:duration>
     <itunes:explicit>false</itunes:explicit>
   </item>
 </channel>
