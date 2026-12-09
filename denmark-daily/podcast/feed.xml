@@ -10,6 +10,16 @@
   <itunes:category text="History"/>
   <itunes:explicit>false</itunes:explicit>
   <item>
+    <title>Towers, Trade and Debt — Christian IV and the Building of Denmark</title>
+    <description>Monarchy. Read the full entry with sources at https://dalran-lab.github.io/dalran-pages/denmark-daily/entry/2026-12-09-towers-trade-and-debt.html</description>
+    <link>https://dalran-lab.github.io/dalran-pages/denmark-daily/</link>
+    <guid isPermaLink="false">denmark-daily-2026-12-09-towers-trade-and-debt</guid>
+    <pubDate>Wed, 09 Dec 2026 06:00:00 +0100</pubDate>
+    <enclosure url="https://dalran-lab.github.io/dalran-pages/denmark-daily/podcast/audio/2026-12-09-towers-trade-and-debt.m4a" length="607828" type="audio/x-m4a"/>
+    <itunes:duration>2:25</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>The Ant That Conquered the World — Arne Jacobsen's Danish Design</title>
     <description>Art &amp; Design. Read the full entry with sources at https://dalran-lab.github.io/dalran-pages/denmark-daily/entry/2026-12-08-the-ant-that-conquered-the-world.html</description>
     <link>https://dalran-lab.github.io/dalran-pages/denmark-daily/</link>
@@ -137,16 +147,6 @@
     <pubDate>Thu, 26 Nov 2026 06:00:00 +0100</pubDate>
     <enclosure url="https://dalran-lab.github.io/dalran-pages/denmark-daily/podcast/audio/2026-11-26-behind-the-gate.m4a" length="645716" type="audio/x-m4a"/>
     <itunes:duration>2:34</itunes:duration>
-    <itunes:explicit>false</itunes:explicit>
-  </item>
-  <item>
-    <title>Lucky Per and Denmark's Uneasy Bargain with Progress — Henrik Pontoppidan's Nobel</title>
-    <description>Literature. Read the full entry with sources at https://dalran-lab.github.io/dalran-pages/denmark-daily/entry/2026-11-25-lucky-per-and-denmark-s-uneasy-bargain-with-prog.html</description>
-    <link>https://dalran-lab.github.io/dalran-pages/denmark-daily/</link>
-    <guid isPermaLink="false">denmark-daily-2026-11-25-lucky-per-and-denmark-s-uneasy-bargain-with-prog</guid>
-    <pubDate>Wed, 25 Nov 2026 06:00:00 +0100</pubDate>
-    <enclosure url="https://dalran-lab.github.io/dalran-pages/denmark-daily/podcast/audio/2026-11-25-lucky-per-and-denmark-s-uneasy-bargain-with-prog.m4a" length="689060" type="audio/x-m4a"/>
-    <itunes:duration>2:43</itunes:duration>
     <itunes:explicit>false</itunes:explicit>
   </item>
 </channel>
