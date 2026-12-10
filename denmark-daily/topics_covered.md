@@ -130,3 +130,4 @@ Format: `date · category · slug · short topic description`.
 - 2026-12-07 · Politics · five-weeks-in-june · Five Weeks in June — How Denmark Traded a Crown for a Constitution
 - 2026-12-08 · Art & Design · the-ant-that-conquered-the-world · The Ant That Conquered the World — Arne Jacobsen's Danish Design
 - 2026-12-09 · Monarchy · towers-trade-and-debt · Towers, Trade and Debt — Christian IV and the Building of Denmark
+- 2026-12-10 · History · denmark-s-birth-certificate · Denmark's Birth Certificate — The Jelling Stones and Harald Bluetooth's Gamble
