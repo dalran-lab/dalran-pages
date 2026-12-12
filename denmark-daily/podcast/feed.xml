@@ -10,6 +10,16 @@
   <itunes:category text="History"/>
   <itunes:explicit>false</itunes:explicit>
   <item>
+    <title>Mermaid Without a Voice — Edvard Eriksen's Copenhagen Icon</title>
+    <description>Art &amp; Design. Read the full entry with sources at https://dalran-lab.github.io/dalran-pages/denmark-daily/entry/2026-12-12-mermaid-without-a-voice.html</description>
+    <link>https://dalran-lab.github.io/dalran-pages/denmark-daily/</link>
+    <guid isPermaLink="false">denmark-daily-2026-12-12-mermaid-without-a-voice</guid>
+    <pubDate>Sat, 12 Dec 2026 06:00:00 +0100</pubDate>
+    <enclosure url="https://dalran-lab.github.io/dalran-pages/denmark-daily/podcast/audio/2026-12-12-mermaid-without-a-voice.m4a" length="651824" type="audio/x-m4a"/>
+    <itunes:duration>2:35</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>Denmark's Oldest Town — Ribe and the Market That Outlasted the Vikings</title>
     <description>History. Read the full entry with sources at https://dalran-lab.github.io/dalran-pages/denmark-daily/entry/2026-12-11-denmark-s-oldest-town.html</description>
     <link>https://dalran-lab.github.io/dalran-pages/denmark-daily/</link>
@@ -137,16 +147,6 @@
     <pubDate>Sun, 29 Nov 2026 06:00:00 +0100</pubDate>
     <enclosure url="https://dalran-lab.github.io/dalran-pages/denmark-daily/podcast/audio/2026-11-29-bread-butter-and-a-hundred-toppings.m4a" length="624698" type="audio/x-m4a"/>
     <itunes:duration>2:29</itunes:duration>
-    <itunes:explicit>false</itunes:explicit>
-  </item>
-  <item>
-    <title>The Vienna Bread That Became Danish — The Strange Origins of Wienerbrød</title>
-    <description>Food. Read the full entry with sources at https://dalran-lab.github.io/dalran-pages/denmark-daily/entry/2026-11-28-the-vienna-bread-that-became-danish.html</description>
-    <link>https://dalran-lab.github.io/dalran-pages/denmark-daily/</link>
-    <guid isPermaLink="false">denmark-daily-2026-11-28-the-vienna-bread-that-became-danish</guid>
-    <pubDate>Sat, 28 Nov 2026 06:00:00 +0100</pubDate>
-    <enclosure url="https://dalran-lab.github.io/dalran-pages/denmark-daily/podcast/audio/2026-11-28-the-vienna-bread-that-became-danish.m4a" length="653857" type="audio/x-m4a"/>
-    <itunes:duration>2:36</itunes:duration>
     <itunes:explicit>false</itunes:explicit>
   </item>
 </channel>

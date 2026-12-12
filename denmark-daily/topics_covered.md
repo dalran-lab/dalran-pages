@@ -132,3 +132,4 @@ Format: `date · category · slug · short topic description`.
 - 2026-12-09 · Monarchy · towers-trade-and-debt · Towers, Trade and Debt — Christian IV and the Building of Denmark
 - 2026-12-10 · History · denmark-s-birth-certificate · Denmark's Birth Certificate — The Jelling Stones and Harald Bluetooth's Gamble
 - 2026-12-11 · History · denmark-s-oldest-town · Denmark's Oldest Town — Ribe and the Market That Outlasted the Vikings
+- 2026-12-12 · Art & Design · mermaid-without-a-voice · Mermaid Without a Voice — Edvard Eriksen's Copenhagen Icon
