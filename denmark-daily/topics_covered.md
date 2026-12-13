@@ -133,3 +133,4 @@ Format: `date · category · slug · short topic description`.
 - 2026-12-10 · History · denmark-s-birth-certificate · Denmark's Birth Certificate — The Jelling Stones and Harald Bluetooth's Gamble
 - 2026-12-11 · History · denmark-s-oldest-town · Denmark's Oldest Town — Ribe and the Market That Outlasted the Vikings
 - 2026-12-12 · Art & Design · mermaid-without-a-voice · Mermaid Without a Voice — Edvard Eriksen's Copenhagen Icon
+- 2026-12-13 · Monarchy · the-king-who-married-europe · The King Who Married Europe — Christian IX and the Glücksburg Inheritance
