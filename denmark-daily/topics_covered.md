@@ -134,3 +134,4 @@ Format: `date · category · slug · short topic description`.
 - 2026-12-11 · History · denmark-s-oldest-town · Denmark's Oldest Town — Ribe and the Market That Outlasted the Vikings
 - 2026-12-12 · Art & Design · mermaid-without-a-voice · Mermaid Without a Voice — Edvard Eriksen's Copenhagen Icon
 - 2026-12-13 · Monarchy · the-king-who-married-europe · The King Who Married Europe — Christian IX and the Glücksburg Inheritance
+- 2026-12-14 · Art & Design · paint-thrown-like-a-weapon · Paint Thrown Like a Weapon — Asger Jorn and the Birth of CoBrA
