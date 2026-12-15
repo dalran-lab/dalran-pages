@@ -135,3 +135,4 @@ Format: `date · category · slug · short topic description`.
 - 2026-12-12 · Art & Design · mermaid-without-a-voice · Mermaid Without a Voice — Edvard Eriksen's Copenhagen Icon
 - 2026-12-13 · Monarchy · the-king-who-married-europe · The King Who Married Europe — Christian IX and the Glücksburg Inheritance
 - 2026-12-14 · Art & Design · paint-thrown-like-a-weapon · Paint Thrown Like a Weapon — Asger Jorn and the Birth of CoBrA
+- 2026-12-15 · Film · the-face-in-close-up · The Face in Close-Up — Carl Th. Dreyer and the Birth of Cinematic Faith
