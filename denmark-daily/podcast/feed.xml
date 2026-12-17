@@ -10,6 +10,16 @@
   <itunes:category text="History"/>
   <itunes:explicit>false</itunes:explicit>
   <item>
+    <title>Written in Stone — The Jelling Monuments and Denmark's Birth Certificate</title>
+    <description>Vikings. Read the full entry with sources at https://dalran-lab.github.io/dalran-pages/denmark-daily/entry/2026-12-17-written-in-stone.html</description>
+    <link>https://dalran-lab.github.io/dalran-pages/denmark-daily/</link>
+    <guid isPermaLink="false">denmark-daily-2026-12-17-written-in-stone</guid>
+    <pubDate>Thu, 17 Dec 2026 06:00:00 +0100</pubDate>
+    <enclosure url="https://dalran-lab.github.io/dalran-pages/denmark-daily/podcast/audio/2026-12-17-written-in-stone.m4a" length="631842" type="audio/x-m4a"/>
+    <itunes:duration>2:30</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>Where Land Breathes Twice a Day — Denmark's Wadden Sea</title>
     <description>Geography. Read the full entry with sources at https://dalran-lab.github.io/dalran-pages/denmark-daily/entry/2026-12-16-where-land-breathes-twice-a-day.html</description>
     <link>https://dalran-lab.github.io/dalran-pages/denmark-daily/</link>
@@ -137,16 +147,6 @@
     <pubDate>Fri, 04 Dec 2026 06:00:00 +0100</pubDate>
     <enclosure url="https://dalran-lab.github.io/dalran-pages/denmark-daily/podcast/audio/2026-12-04-foraged-from-the-forest-floor.m4a" length="664174" type="audio/x-m4a"/>
     <itunes:duration>2:37</itunes:duration>
-    <itunes:explicit>false</itunes:explicit>
-  </item>
-  <item>
-    <title>The Astronomer Who Caught Light Running Late — Ole Rømer's 1676 Discovery</title>
-    <description>Science. Read the full entry with sources at https://dalran-lab.github.io/dalran-pages/denmark-daily/entry/2026-12-03-the-astronomer-who-caught-light-running-late.html</description>
-    <link>https://dalran-lab.github.io/dalran-pages/denmark-daily/</link>
-    <guid isPermaLink="false">denmark-daily-2026-12-03-the-astronomer-who-caught-light-running-late</guid>
-    <pubDate>Thu, 03 Dec 2026 06:00:00 +0100</pubDate>
-    <enclosure url="https://dalran-lab.github.io/dalran-pages/denmark-daily/podcast/audio/2026-12-03-the-astronomer-who-caught-light-running-late.m4a" length="639242" type="audio/x-m4a"/>
-    <itunes:duration>2:32</itunes:duration>
     <itunes:explicit>false</itunes:explicit>
   </item>
 </channel>

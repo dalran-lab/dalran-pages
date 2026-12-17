@@ -137,3 +137,4 @@ Format: `date · category · slug · short topic description`.
 - 2026-12-14 · Art & Design · paint-thrown-like-a-weapon · Paint Thrown Like a Weapon — Asger Jorn and the Birth of CoBrA
 - 2026-12-15 · Film · the-face-in-close-up · The Face in Close-Up — Carl Th. Dreyer and the Birth of Cinematic Faith
 - 2026-12-16 · Geography · where-land-breathes-twice-a-day · Where Land Breathes Twice a Day — Denmark's Wadden Sea
+- 2026-12-17 · Vikings · written-in-stone · Written in Stone — The Jelling Monuments and Denmark's Birth Certificate
