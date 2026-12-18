@@ -10,6 +10,16 @@
   <itunes:category text="History"/>
   <itunes:explicit>false</itunes:explicit>
   <item>
+    <title>Eighteen Kilometers of Steel — The Great Belt Bridge Unites Denmark</title>
+    <description>Geography. Read the full entry with sources at https://dalran-lab.github.io/dalran-pages/denmark-daily/entry/2026-12-18-eighteen-kilometers-of-steel.html</description>
+    <link>https://dalran-lab.github.io/dalran-pages/denmark-daily/</link>
+    <guid isPermaLink="false">denmark-daily-2026-12-18-eighteen-kilometers-of-steel</guid>
+    <pubDate>Fri, 18 Dec 2026 06:00:00 +0100</pubDate>
+    <enclosure url="https://dalran-lab.github.io/dalran-pages/denmark-daily/podcast/audio/2026-12-18-eighteen-kilometers-of-steel.m4a" length="603653" type="audio/x-m4a"/>
+    <itunes:duration>2:23</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>Written in Stone — The Jelling Monuments and Denmark's Birth Certificate</title>
     <description>Vikings. Read the full entry with sources at https://dalran-lab.github.io/dalran-pages/denmark-daily/entry/2026-12-17-written-in-stone.html</description>
     <link>https://dalran-lab.github.io/dalran-pages/denmark-daily/</link>
@@ -137,16 +147,6 @@
     <pubDate>Sat, 05 Dec 2026 06:00:00 +0100</pubDate>
     <enclosure url="https://dalran-lab.github.io/dalran-pages/denmark-daily/podcast/audio/2026-12-05-four-hundred-years-without-losing-a-second.m4a" length="630588" type="audio/x-m4a"/>
     <itunes:duration>2:30</itunes:duration>
-    <itunes:explicit>false</itunes:explicit>
-  </item>
-  <item>
-    <title>Foraged From the Forest Floor — Noma and the New Nordic Revolution</title>
-    <description>Food. Read the full entry with sources at https://dalran-lab.github.io/dalran-pages/denmark-daily/entry/2026-12-04-foraged-from-the-forest-floor.html</description>
-    <link>https://dalran-lab.github.io/dalran-pages/denmark-daily/</link>
-    <guid isPermaLink="false">denmark-daily-2026-12-04-foraged-from-the-forest-floor</guid>
-    <pubDate>Fri, 04 Dec 2026 06:00:00 +0100</pubDate>
-    <enclosure url="https://dalran-lab.github.io/dalran-pages/denmark-daily/podcast/audio/2026-12-04-foraged-from-the-forest-floor.m4a" length="664174" type="audio/x-m4a"/>
-    <itunes:duration>2:37</itunes:duration>
     <itunes:explicit>false</itunes:explicit>
   </item>
 </channel>
