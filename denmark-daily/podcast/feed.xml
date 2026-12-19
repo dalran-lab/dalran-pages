@@ -10,6 +10,16 @@
   <itunes:category text="History"/>
   <itunes:explicit>false</itunes:explicit>
   <item>
+    <title>Ants, Moss and a Manifesto — How Noma Reinvented Danish Food</title>
+    <description>Food. Read the full entry with sources at https://dalran-lab.github.io/dalran-pages/denmark-daily/entry/2026-12-19-ants-moss-and-a-manifesto.html</description>
+    <link>https://dalran-lab.github.io/dalran-pages/denmark-daily/</link>
+    <guid isPermaLink="false">denmark-daily-2026-12-19-ants-moss-and-a-manifesto</guid>
+    <pubDate>Sat, 19 Dec 2026 06:00:00 +0100</pubDate>
+    <enclosure url="https://dalran-lab.github.io/dalran-pages/denmark-daily/podcast/audio/2026-12-19-ants-moss-and-a-manifesto.m4a" length="653731" type="audio/x-m4a"/>
+    <itunes:duration>2:36</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>Eighteen Kilometers of Steel — The Great Belt Bridge Unites Denmark</title>
     <description>Geography. Read the full entry with sources at https://dalran-lab.github.io/dalran-pages/denmark-daily/entry/2026-12-18-eighteen-kilometers-of-steel.html</description>
     <link>https://dalran-lab.github.io/dalran-pages/denmark-daily/</link>
@@ -137,16 +147,6 @@
     <pubDate>Sun, 06 Dec 2026 06:00:00 +0100</pubDate>
     <enclosure url="https://dalran-lab.github.io/dalran-pages/denmark-daily/podcast/audio/2026-12-06-painting-the-edge-of-denmark.m4a" length="584125" type="audio/x-m4a"/>
     <itunes:duration>2:19</itunes:duration>
-    <itunes:explicit>false</itunes:explicit>
-  </item>
-  <item>
-    <title>Four Hundred Years Without Losing a Second — Jens Olsen's World Clock</title>
-    <description>Science. Read the full entry with sources at https://dalran-lab.github.io/dalran-pages/denmark-daily/entry/2026-12-05-four-hundred-years-without-losing-a-second.html</description>
-    <link>https://dalran-lab.github.io/dalran-pages/denmark-daily/</link>
-    <guid isPermaLink="false">denmark-daily-2026-12-05-four-hundred-years-without-losing-a-second</guid>
-    <pubDate>Sat, 05 Dec 2026 06:00:00 +0100</pubDate>
-    <enclosure url="https://dalran-lab.github.io/dalran-pages/denmark-daily/podcast/audio/2026-12-05-four-hundred-years-without-losing-a-second.m4a" length="630588" type="audio/x-m4a"/>
-    <itunes:duration>2:30</itunes:duration>
     <itunes:explicit>false</itunes:explicit>
   </item>
 </channel>
