@@ -10,6 +10,16 @@
   <itunes:category text="History"/>
   <itunes:explicit>false</itunes:explicit>
   <item>
+    <title>Ellipses and Epigrams — Piet Hein's Quietly Defiant Genius</title>
+    <description>Art &amp; Design. Read the full entry with sources at https://dalran-lab.github.io/dalran-pages/denmark-daily/entry/2026-12-20-ellipses-and-epigrams.html</description>
+    <link>https://dalran-lab.github.io/dalran-pages/denmark-daily/</link>
+    <guid isPermaLink="false">denmark-daily-2026-12-20-ellipses-and-epigrams</guid>
+    <pubDate>Sun, 20 Dec 2026 06:00:00 +0100</pubDate>
+    <enclosure url="https://dalran-lab.github.io/dalran-pages/denmark-daily/podcast/audio/2026-12-20-ellipses-and-epigrams.m4a" length="652508" type="audio/x-m4a"/>
+    <itunes:duration>2:35</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>Ants, Moss and a Manifesto — How Noma Reinvented Danish Food</title>
     <description>Food. Read the full entry with sources at https://dalran-lab.github.io/dalran-pages/denmark-daily/entry/2026-12-19-ants-moss-and-a-manifesto.html</description>
     <link>https://dalran-lab.github.io/dalran-pages/denmark-daily/</link>
@@ -137,16 +147,6 @@
     <pubDate>Mon, 07 Dec 2026 06:00:00 +0100</pubDate>
     <enclosure url="https://dalran-lab.github.io/dalran-pages/denmark-daily/podcast/audio/2026-12-07-five-weeks-in-june.m4a" length="763789" type="audio/x-m4a"/>
     <itunes:duration>3:02</itunes:duration>
-    <itunes:explicit>false</itunes:explicit>
-  </item>
-  <item>
-    <title>Painting the Edge of Denmark — The Skagen Painters and the Light at World's End</title>
-    <description>Art &amp; Design. Read the full entry with sources at https://dalran-lab.github.io/dalran-pages/denmark-daily/entry/2026-12-06-painting-the-edge-of-denmark.html</description>
-    <link>https://dalran-lab.github.io/dalran-pages/denmark-daily/</link>
-    <guid isPermaLink="false">denmark-daily-2026-12-06-painting-the-edge-of-denmark</guid>
-    <pubDate>Sun, 06 Dec 2026 06:00:00 +0100</pubDate>
-    <enclosure url="https://dalran-lab.github.io/dalran-pages/denmark-daily/podcast/audio/2026-12-06-painting-the-edge-of-denmark.m4a" length="584125" type="audio/x-m4a"/>
-    <itunes:duration>2:19</itunes:duration>
     <itunes:explicit>false</itunes:explicit>
   </item>
 </channel>

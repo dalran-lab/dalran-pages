@@ -140,3 +140,4 @@ Format: `date · category · slug · short topic description`.
 - 2026-12-17 · Vikings · written-in-stone · Written in Stone — The Jelling Monuments and Denmark's Birth Certificate
 - 2026-12-18 · Geography · eighteen-kilometers-of-steel · Eighteen Kilometers of Steel — The Great Belt Bridge Unites Denmark
 - 2026-12-19 · Food · ants-moss-and-a-manifesto · Ants, Moss and a Manifesto — How Noma Reinvented Danish Food
+- 2026-12-20 · Art & Design · ellipses-and-epigrams · Ellipses and Epigrams — Piet Hein's Quietly Defiant Genius
