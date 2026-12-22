@@ -142,3 +142,4 @@ Format: `date · category · slug · short topic description`.
 - 2026-12-19 · Food · ants-moss-and-a-manifesto · Ants, Moss and a Manifesto — How Noma Reinvented Danish Food
 - 2026-12-20 · Art & Design · ellipses-and-epigrams · Ellipses and Epigrams — Piet Hein's Quietly Defiant Genius
 - 2026-12-21 · Politics · one-crown-three-lands · One Crown, Three Lands — Denmark's Atlantic Kingdom
+- 2026-12-22 · History · fishing-boats-at-midnight · Fishing Boats at Midnight — Denmark's Rescue of Its Jews
