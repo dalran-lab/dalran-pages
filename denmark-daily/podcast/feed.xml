@@ -10,6 +10,16 @@
   <itunes:category text="History"/>
   <itunes:explicit>false</itunes:explicit>
   <item>
+    <title>The Physiologist Who Watched Capillaries Breathe — August Krogh's Nobel Discovery</title>
+    <description>Science. Read the full entry with sources at https://dalran-lab.github.io/dalran-pages/denmark-daily/entry/2026-12-23-the-physiologist-who-watched-capillaries-breathe.html</description>
+    <link>https://dalran-lab.github.io/dalran-pages/denmark-daily/</link>
+    <guid isPermaLink="false">denmark-daily-2026-12-23-the-physiologist-who-watched-capillaries-breathe</guid>
+    <pubDate>Wed, 23 Dec 2026 06:00:00 +0100</pubDate>
+    <enclosure url="https://dalran-lab.github.io/dalran-pages/denmark-daily/podcast/audio/2026-12-23-the-physiologist-who-watched-capillaries-breathe.m4a" length="625371" type="audio/x-m4a"/>
+    <itunes:duration>2:29</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>Fishing Boats at Midnight — Denmark's Rescue of Its Jews</title>
     <description>History. Read the full entry with sources at https://dalran-lab.github.io/dalran-pages/denmark-daily/entry/2026-12-22-fishing-boats-at-midnight.html</description>
     <link>https://dalran-lab.github.io/dalran-pages/denmark-daily/</link>
@@ -137,16 +147,6 @@
     <pubDate>Thu, 10 Dec 2026 06:00:00 +0100</pubDate>
     <enclosure url="https://dalran-lab.github.io/dalran-pages/denmark-daily/podcast/audio/2026-12-10-denmark-s-birth-certificate.m4a" length="649038" type="audio/x-m4a"/>
     <itunes:duration>2:34</itunes:duration>
-    <itunes:explicit>false</itunes:explicit>
-  </item>
-  <item>
-    <title>Towers, Trade and Debt — Christian IV and the Building of Denmark</title>
-    <description>Monarchy. Read the full entry with sources at https://dalran-lab.github.io/dalran-pages/denmark-daily/entry/2026-12-09-towers-trade-and-debt.html</description>
-    <link>https://dalran-lab.github.io/dalran-pages/denmark-daily/</link>
-    <guid isPermaLink="false">denmark-daily-2026-12-09-towers-trade-and-debt</guid>
-    <pubDate>Wed, 09 Dec 2026 06:00:00 +0100</pubDate>
-    <enclosure url="https://dalran-lab.github.io/dalran-pages/denmark-daily/podcast/audio/2026-12-09-towers-trade-and-debt.m4a" length="607828" type="audio/x-m4a"/>
-    <itunes:duration>2:25</itunes:duration>
     <itunes:explicit>false</itunes:explicit>
   </item>
 </channel>
