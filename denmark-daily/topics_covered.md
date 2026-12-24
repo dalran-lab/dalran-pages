@@ -144,3 +144,4 @@ Format: `date · category · slug · short topic description`.
 - 2026-12-21 · Politics · one-crown-three-lands · One Crown, Three Lands — Denmark's Atlantic Kingdom
 - 2026-12-22 · History · fishing-boats-at-midnight · Fishing Boats at Midnight — Denmark's Rescue of Its Jews
 - 2026-12-23 · Science · the-physiologist-who-watched-capillaries-breathe · The Physiologist Who Watched Capillaries Breathe — August Krogh's Nobel Discovery
+- 2026-12-24 · Food · bread-as-canvas · Bread as Canvas — The Quiet Art of Danish Smørrebrød
