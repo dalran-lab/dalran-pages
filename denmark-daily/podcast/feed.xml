@@ -10,6 +10,16 @@
   <itunes:category text="History"/>
   <itunes:explicit>false</itunes:explicit>
   <item>
+    <title>Bricks Stacked Like an Organ — Grundtvig's Church and Denmark's Expressionist Gothic</title>
+    <description>Art &amp; Design. Read the full entry with sources at https://dalran-lab.github.io/dalran-pages/denmark-daily/entry/2026-12-25-bricks-stacked-like-an-organ.html</description>
+    <link>https://dalran-lab.github.io/dalran-pages/denmark-daily/</link>
+    <guid isPermaLink="false">denmark-daily-2026-12-25-bricks-stacked-like-an-organ</guid>
+    <pubDate>Fri, 25 Dec 2026 06:00:00 +0100</pubDate>
+    <enclosure url="https://dalran-lab.github.io/dalran-pages/denmark-daily/podcast/audio/2026-12-25-bricks-stacked-like-an-organ.m4a" length="694027" type="audio/x-m4a"/>
+    <itunes:duration>2:45</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>Bread as Canvas — The Quiet Art of Danish Smørrebrød</title>
     <description>Food. Read the full entry with sources at https://dalran-lab.github.io/dalran-pages/denmark-daily/entry/2026-12-24-bread-as-canvas.html</description>
     <link>https://dalran-lab.github.io/dalran-pages/denmark-daily/</link>
@@ -137,16 +147,6 @@
     <pubDate>Sat, 12 Dec 2026 06:00:00 +0100</pubDate>
     <enclosure url="https://dalran-lab.github.io/dalran-pages/denmark-daily/podcast/audio/2026-12-12-mermaid-without-a-voice.m4a" length="651824" type="audio/x-m4a"/>
     <itunes:duration>2:35</itunes:duration>
-    <itunes:explicit>false</itunes:explicit>
-  </item>
-  <item>
-    <title>Denmark's Oldest Town — Ribe and the Market That Outlasted the Vikings</title>
-    <description>History. Read the full entry with sources at https://dalran-lab.github.io/dalran-pages/denmark-daily/entry/2026-12-11-denmark-s-oldest-town.html</description>
-    <link>https://dalran-lab.github.io/dalran-pages/denmark-daily/</link>
-    <guid isPermaLink="false">denmark-daily-2026-12-11-denmark-s-oldest-town</guid>
-    <pubDate>Fri, 11 Dec 2026 06:00:00 +0100</pubDate>
-    <enclosure url="https://dalran-lab.github.io/dalran-pages/denmark-daily/podcast/audio/2026-12-11-denmark-s-oldest-town.m4a" length="611698" type="audio/x-m4a"/>
-    <itunes:duration>2:26</itunes:duration>
     <itunes:explicit>false</itunes:explicit>
   </item>
 </channel>
