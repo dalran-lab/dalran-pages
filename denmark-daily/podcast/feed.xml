@@ -10,6 +10,16 @@
   <itunes:category text="History"/>
   <itunes:explicit>false</itunes:explicit>
   <item>
+    <title>The Grook Master — Piet Hein's War Against Despair</title>
+    <description>Science. Read the full entry with sources at https://dalran-lab.github.io/dalran-pages/denmark-daily/entry/2026-12-27-the-grook-master.html</description>
+    <link>https://dalran-lab.github.io/dalran-pages/denmark-daily/</link>
+    <guid isPermaLink="false">denmark-daily-2026-12-27-the-grook-master</guid>
+    <pubDate>Sun, 27 Dec 2026 06:00:00 +0100</pubDate>
+    <enclosure url="https://dalran-lab.github.io/dalran-pages/denmark-daily/podcast/audio/2026-12-27-the-grook-master.m4a" length="655487" type="audio/x-m4a"/>
+    <itunes:duration>2:36</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>Thou Shalt Not Think You Are Special — The Law of Jante</title>
     <description>Society. Read the full entry with sources at https://dalran-lab.github.io/dalran-pages/denmark-daily/entry/2026-12-26-thou-shalt-not-think-you-are-special.html</description>
     <link>https://dalran-lab.github.io/dalran-pages/denmark-daily/</link>
@@ -137,16 +147,6 @@
     <pubDate>Mon, 14 Dec 2026 06:00:00 +0100</pubDate>
     <enclosure url="https://dalran-lab.github.io/dalran-pages/denmark-daily/podcast/audio/2026-12-14-paint-thrown-like-a-weapon.m4a" length="683588" type="audio/x-m4a"/>
     <itunes:duration>2:42</itunes:duration>
-    <itunes:explicit>false</itunes:explicit>
-  </item>
-  <item>
-    <title>The King Who Married Europe — Christian IX and the Glücksburg Inheritance</title>
-    <description>Monarchy. Read the full entry with sources at https://dalran-lab.github.io/dalran-pages/denmark-daily/entry/2026-12-13-the-king-who-married-europe.html</description>
-    <link>https://dalran-lab.github.io/dalran-pages/denmark-daily/</link>
-    <guid isPermaLink="false">denmark-daily-2026-12-13-the-king-who-married-europe</guid>
-    <pubDate>Sun, 13 Dec 2026 06:00:00 +0100</pubDate>
-    <enclosure url="https://dalran-lab.github.io/dalran-pages/denmark-daily/podcast/audio/2026-12-13-the-king-who-married-europe.m4a" length="604220" type="audio/x-m4a"/>
-    <itunes:duration>2:24</itunes:duration>
     <itunes:explicit>false</itunes:explicit>
   </item>
 </channel>

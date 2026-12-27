@@ -147,3 +147,4 @@ Format: `date · category · slug · short topic description`.
 - 2026-12-24 · Food · bread-as-canvas · Bread as Canvas — The Quiet Art of Danish Smørrebrød
 - 2026-12-25 · Art & Design · bricks-stacked-like-an-organ · Bricks Stacked Like an Organ — Grundtvig's Church and Denmark's Expressionist Gothic
 - 2026-12-26 · Society · thou-shalt-not-think-you-are-special · Thou Shalt Not Think You Are Special — The Law of Jante
+- 2026-12-27 · Science · the-grook-master · The Grook Master — Piet Hein's War Against Despair
