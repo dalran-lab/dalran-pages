@@ -10,6 +10,16 @@
   <itunes:category text="History"/>
   <itunes:explicit>false</itunes:explicit>
   <item>
+    <title>The Peace That Cost a Kingdom — Denmark and the Treaty of Kiel</title>
+    <description>History. Read the full entry with sources at https://dalran-lab.github.io/dalran-pages/denmark-daily/entry/2026-12-29-the-peace-that-cost-a-kingdom.html</description>
+    <link>https://dalran-lab.github.io/dalran-pages/denmark-daily/</link>
+    <guid isPermaLink="false">denmark-daily-2026-12-29-the-peace-that-cost-a-kingdom</guid>
+    <pubDate>Tue, 29 Dec 2026 06:00:00 +0100</pubDate>
+    <enclosure url="https://dalran-lab.github.io/dalran-pages/denmark-daily/podcast/audio/2026-12-29-the-peace-that-cost-a-kingdom.m4a" length="638776" type="audio/x-m4a"/>
+    <itunes:duration>2:32</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>The Catch in the Throat — Denmark's Mysterious Stød</title>
     <description>Language. Read the full entry with sources at https://dalran-lab.github.io/dalran-pages/denmark-daily/entry/2026-12-28-the-catch-in-the-throat.html</description>
     <link>https://dalran-lab.github.io/dalran-pages/denmark-daily/</link>
@@ -137,16 +147,6 @@
     <pubDate>Wed, 16 Dec 2026 06:00:00 +0100</pubDate>
     <enclosure url="https://dalran-lab.github.io/dalran-pages/denmark-daily/podcast/audio/2026-12-16-where-land-breathes-twice-a-day.m4a" length="597060" type="audio/x-m4a"/>
     <itunes:duration>2:22</itunes:duration>
-    <itunes:explicit>false</itunes:explicit>
-  </item>
-  <item>
-    <title>The Face in Close-Up — Carl Th. Dreyer and the Birth of Cinematic Faith</title>
-    <description>Film. Read the full entry with sources at https://dalran-lab.github.io/dalran-pages/denmark-daily/entry/2026-12-15-the-face-in-close-up.html</description>
-    <link>https://dalran-lab.github.io/dalran-pages/denmark-daily/</link>
-    <guid isPermaLink="false">denmark-daily-2026-12-15-the-face-in-close-up</guid>
-    <pubDate>Tue, 15 Dec 2026 06:00:00 +0100</pubDate>
-    <enclosure url="https://dalran-lab.github.io/dalran-pages/denmark-daily/podcast/audio/2026-12-15-the-face-in-close-up.m4a" length="679338" type="audio/x-m4a"/>
-    <itunes:duration>2:41</itunes:duration>
     <itunes:explicit>false</itunes:explicit>
   </item>
 </channel>
