@@ -10,6 +10,16 @@
   <itunes:category text="History"/>
   <itunes:explicit>false</itunes:explicit>
   <item>
+    <title>Light Without Glare — Poul Henningsen and the Lamp That Redefined Danish Design</title>
+    <description>Art &amp; Design. Read the full entry with sources at https://dalran-lab.github.io/dalran-pages/denmark-daily/entry/2026-12-30-light-without-glare.html</description>
+    <link>https://dalran-lab.github.io/dalran-pages/denmark-daily/</link>
+    <guid isPermaLink="false">denmark-daily-2026-12-30-light-without-glare</guid>
+    <pubDate>Wed, 30 Dec 2026 06:00:00 +0100</pubDate>
+    <enclosure url="https://dalran-lab.github.io/dalran-pages/denmark-daily/podcast/audio/2026-12-30-light-without-glare.m4a" length="629476" type="audio/x-m4a"/>
+    <itunes:duration>2:30</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>The Peace That Cost a Kingdom — Denmark and the Treaty of Kiel</title>
     <description>History. Read the full entry with sources at https://dalran-lab.github.io/dalran-pages/denmark-daily/entry/2026-12-29-the-peace-that-cost-a-kingdom.html</description>
     <link>https://dalran-lab.github.io/dalran-pages/denmark-daily/</link>
@@ -137,16 +147,6 @@
     <pubDate>Thu, 17 Dec 2026 06:00:00 +0100</pubDate>
     <enclosure url="https://dalran-lab.github.io/dalran-pages/denmark-daily/podcast/audio/2026-12-17-written-in-stone.m4a" length="631842" type="audio/x-m4a"/>
     <itunes:duration>2:30</itunes:duration>
-    <itunes:explicit>false</itunes:explicit>
-  </item>
-  <item>
-    <title>Where Land Breathes Twice a Day — Denmark's Wadden Sea</title>
-    <description>Geography. Read the full entry with sources at https://dalran-lab.github.io/dalran-pages/denmark-daily/entry/2026-12-16-where-land-breathes-twice-a-day.html</description>
-    <link>https://dalran-lab.github.io/dalran-pages/denmark-daily/</link>
-    <guid isPermaLink="false">denmark-daily-2026-12-16-where-land-breathes-twice-a-day</guid>
-    <pubDate>Wed, 16 Dec 2026 06:00:00 +0100</pubDate>
-    <enclosure url="https://dalran-lab.github.io/dalran-pages/denmark-daily/podcast/audio/2026-12-16-where-land-breathes-twice-a-day.m4a" length="597060" type="audio/x-m4a"/>
-    <itunes:duration>2:22</itunes:duration>
     <itunes:explicit>false</itunes:explicit>
   </item>
 </channel>
