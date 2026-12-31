@@ -151,3 +151,4 @@ Format: `date · category · slug · short topic description`.
 - 2026-12-28 · Language · the-catch-in-the-throat · The Catch in the Throat — Denmark's Mysterious Stød
 - 2026-12-29 · History · the-peace-that-cost-a-kingdom · The Peace That Cost a Kingdom — Denmark and the Treaty of Kiel
 - 2026-12-30 · Art & Design · light-without-glare · Light Without Glare — Poul Henningsen and the Lamp That Redefined Danish Design
+- 2026-12-31 · Science · the-unicorn-that-was-a-whale · The Unicorn That Was a Whale — Ole Worm's Cabinet of Wonders
