@@ -10,6 +10,16 @@
   <itunes:category text="History"/>
   <itunes:explicit>false</itunes:explicit>
   <item>
+    <title>The Frog, the Capillary and a Nobel — August Krogh's Quiet Revolution</title>
+    <description>Science. Read the full entry with sources at https://dalran-lab.github.io/dalran-pages/denmark-daily/entry/2027-01-01-the-frog-the-capillary-and-a-nobel.html</description>
+    <link>https://dalran-lab.github.io/dalran-pages/denmark-daily/</link>
+    <guid isPermaLink="false">denmark-daily-2027-01-01-the-frog-the-capillary-and-a-nobel</guid>
+    <pubDate>Fri, 01 Jan 2027 06:00:00 +0100</pubDate>
+    <enclosure url="https://dalran-lab.github.io/dalran-pages/denmark-daily/podcast/audio/2027-01-01-the-frog-the-capillary-and-a-nobel.m4a" length="662304" type="audio/x-m4a"/>
+    <itunes:duration>2:37</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>The Unicorn That Was a Whale — Ole Worm's Cabinet of Wonders</title>
     <description>Science. Read the full entry with sources at https://dalran-lab.github.io/dalran-pages/denmark-daily/entry/2026-12-31-the-unicorn-that-was-a-whale.html</description>
     <link>https://dalran-lab.github.io/dalran-pages/denmark-daily/</link>
@@ -137,16 +147,6 @@
     <pubDate>Sat, 19 Dec 2026 06:00:00 +0100</pubDate>
     <enclosure url="https://dalran-lab.github.io/dalran-pages/denmark-daily/podcast/audio/2026-12-19-ants-moss-and-a-manifesto.m4a" length="653731" type="audio/x-m4a"/>
     <itunes:duration>2:36</itunes:duration>
-    <itunes:explicit>false</itunes:explicit>
-  </item>
-  <item>
-    <title>Eighteen Kilometers of Steel — The Great Belt Bridge Unites Denmark</title>
-    <description>Geography. Read the full entry with sources at https://dalran-lab.github.io/dalran-pages/denmark-daily/entry/2026-12-18-eighteen-kilometers-of-steel.html</description>
-    <link>https://dalran-lab.github.io/dalran-pages/denmark-daily/</link>
-    <guid isPermaLink="false">denmark-daily-2026-12-18-eighteen-kilometers-of-steel</guid>
-    <pubDate>Fri, 18 Dec 2026 06:00:00 +0100</pubDate>
-    <enclosure url="https://dalran-lab.github.io/dalran-pages/denmark-daily/podcast/audio/2026-12-18-eighteen-kilometers-of-steel.m4a" length="603653" type="audio/x-m4a"/>
-    <itunes:duration>2:23</itunes:duration>
     <itunes:explicit>false</itunes:explicit>
   </item>
 </channel>
