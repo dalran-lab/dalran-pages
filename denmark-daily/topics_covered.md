@@ -153,3 +153,4 @@ Format: `date · category · slug · short topic description`.
 - 2026-12-30 · Art & Design · light-without-glare · Light Without Glare — Poul Henningsen and the Lamp That Redefined Danish Design
 - 2026-12-31 · Science · the-unicorn-that-was-a-whale · The Unicorn That Was a Whale — Ole Worm's Cabinet of Wonders
 - 2027-01-01 · Science · the-frog-the-capillary-and-a-nobel · The Frog, the Capillary and a Nobel — August Krogh's Quiet Revolution
+- 2027-01-02 · Society · songs-for-the-common-man · Songs for the Common Man — Grundtvig and Denmark's Folk High Schools
